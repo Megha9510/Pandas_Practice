@@ -1,0 +1,101 @@
+OrderID,CustomerName,Product,Category,Price,Quantity,Discount,OrderDate,City
+ORD1000,Alice,Laptop,Gadgets ,,3.0,,2024-01-01,delhi
+ORD1001,Daisy ,Laptop,ACCESSORIES,,4.0,5.0,2024-01-02,
+ORD1002,Daisy ,Headphones,Electronics,1490.79,3.0,10.0,2024-01-03,
+ORD1003,Alice,Headphones,ACCESSORIES,1237.45,1.0,10.0,2024-01-04,Mumbai
+ORD1004,Daisy ,Headphones,ACCESSORIES,396.44,4.0,5.0,2024-01-05,delhi
+ORD1005,  Ethan,Tablet ,ACCESSORIES,396.39,1.0,5.0,2024-01-06,Chennai
+ORD1006,Alice,Tablet ,ACCESSORIES,210.36,4.0,0.0,2024-01-07,Bangalore 
+ORD1007,Alice, charger,Gadgets ,1745.73,4.0,10.0,2024-01-08,delhi
+ORD1008,Daisy ,phone,Electronics,1242.12,2.0,10.0,2024-01-09,Chennai
+ORD1009,CHARLIE,Tablet ,ACCESSORIES,1445.34,1.0,,2024-01-10,Bangalore 
+ORD1010,  Ethan,Laptop,ACCESSORIES,139.11,3.0,5.0,2024-01-11,delhi
+ORD1011,bob,Headphones,Electronics,1942.83,3.0,0.0,2024-01-12,Mumbai
+ORD1012,Daisy ,Laptop,Gadgets ,1681.64,1.0,0.0,2024-01-13,Chennai
+ORD1013,Alice,Tablet ,Gadgets ,503.44,3.0,0.0,2024-01-14,Bangalore 
+ORD1014,Daisy ,Tablet ,Gadgets ,445.47,3.0,10.0,2024-01-15,delhi
+ORD1015,bob, charger,ACCESSORIES,448.47,1.0,10.0,2024-01-16,delhi
+ORD1016,Daisy ,Headphones,Gadgets ,678.06,,,2024-01-17,Mumbai
+ORD1017,CHARLIE, charger,ACCESSORIES,1097.04,1.0,5.0,2024-01-18,Chennai
+ORD1018,CHARLIE,Headphones,Electronics,,4.0,10.0,2024-01-19,Bangalore 
+ORD1019,Alice,Headphones,ACCESSORIES,653.34,3.0,,2024-01-20,Chennai
+ORD1020,Daisy ,Tablet ,Electronics,1262.52,3.0,,2024-01-21,Bangalore 
+ORD1021,  Ethan, charger,electronics,365.04,3.0,10.0,2024-01-22,Mumbai
+ORD1022,Daisy ,Tablet ,Gadgets ,655.07,2.0,10.0,2024-01-23,
+ORD1023,Daisy ,Tablet ,electronics,796.09,,10.0,2024-01-24,
+ORD1024,bob,Laptop,Gadgets ,966.53,2.0,,2024-01-25,Mumbai
+ORD1025,bob, charger,electronics,1591.83,2.0,10.0,2024-01-26,Bangalore 
+ORD1026,bob,Headphones,Electronics,479.38,1.0,10.0,2024-01-27,Mumbai
+ORD1027,  Ethan,Tablet ,ACCESSORIES,1077.05,2.0,10.0,2024-01-28,Bangalore 
+ORD1028,Daisy ,Tablet ,ACCESSORIES,1225.59,1.0,10.0,2024-01-29,Mumbai
+ORD1029,CHARLIE,Headphones,ACCESSORIES,188.26,1.0,0.0,2024-01-30,delhi
+ORD1030,Alice,Headphones,Electronics,1254.34,2.0,10.0,2024-01-31,delhi
+ORD1031,Daisy ,Headphones,electronics,,4.0,0.0,2024-02-01,delhi
+ORD1032,  Ethan,Headphones,Electronics,223.6,4.0,10.0,2024-02-02,delhi
+ORD1033,Alice,Laptop,electronics,1902.88,4.0,10.0,2024-02-03,delhi
+ORD1034,Daisy , charger,Gadgets ,1934.7,4.0,5.0,2024-02-04,delhi
+ORD1035,  Ethan,phone,Electronics,1635.95,4.0,5.0,2024-02-05,Mumbai
+ORD1036,Daisy , charger,ACCESSORIES,678.77,2.0,5.0,2024-02-06,Mumbai
+ORD1037,bob, charger,ACCESSORIES,285.58,,5.0,2024-02-07,Bangalore 
+ORD1038,  Ethan,Laptop,electronics,1400.04,3.0,5.0,2024-02-08,Chennai
+ORD1039,Alice,Tablet ,Gadgets ,936.29,4.0,0.0,2024-02-09,Bangalore 
+ORD1040,Daisy ,Headphones,Gadgets ,331.87,2.0,,2024-02-10,Chennai
+ORD1041,Daisy ,Laptop,ACCESSORIES,1040.84,3.0,,2024-02-11,Chennai
+ORD1042,  Ethan,Headphones,electronics,165.34,4.0,0.0,2024-02-12,
+ORD1043,  Ethan,Laptop,ACCESSORIES,,1.0,10.0,2024-02-13,
+ORD1044,  Ethan,Headphones,Gadgets ,591.68,3.0,5.0,2024-02-14,
+ORD1045,bob,Laptop,Gadgets ,1358.79,2.0,0.0,2024-02-15,Bangalore 
+ORD1046,Alice, charger,Electronics,692.25,1.0,10.0,2024-02-16,Chennai
+ORD1047,Alice,Headphones,ACCESSORIES,1088.13,1.0,0.0,2024-02-17,
+ORD1048,bob,Laptop,ACCESSORIES,1138.75,1.0,10.0,2024-02-18,
+ORD1049,bob,phone,electronics,451.22,3.0,0.0,2024-02-19,Bangalore 
+ORD1050,CHARLIE,Headphones,Electronics,1942.21,2.0,5.0,2024-02-20,delhi
+ORD1051,Daisy ,Tablet ,Gadgets ,1572.75,1.0,,2024-02-21,delhi
+ORD1052,Daisy ,phone,Electronics,,4.0,10.0,2024-02-22,
+ORD1053,Daisy ,phone,ACCESSORIES,1800.17,1.0,,2024-02-23,Mumbai
+ORD1054,CHARLIE, charger,electronics,1236.01,,,2024-02-24,
+ORD1055,bob, charger,electronics,1851.56,,,2024-02-25,Bangalore 
+ORD1056,Daisy ,Tablet ,Gadgets ,268.14,3.0,,2024-02-26,delhi
+ORD1057,  Ethan,phone,electronics,472.37,2.0,10.0,2024-02-27,delhi
+ORD1058,  Ethan,Headphones,Electronics,185.93,4.0,0.0,2024-02-28,Chennai
+ORD1059,bob, charger,ACCESSORIES,718.13,3.0,10.0,2024-02-29,delhi
+ORD1060,Daisy , charger,electronics,838.49,1.0,10.0,2024-03-01,Mumbai
+ORD1061,  Ethan, charger,electronics,615.56,2.0,10.0,2024-03-02,
+ORD1062,Alice,Headphones,ACCESSORIES,1674.6,1.0,,2024-03-03,Chennai
+ORD1063,bob,phone,ACCESSORIES,777.83,1.0,5.0,2024-03-04,Bangalore 
+ORD1064,Alice,Headphones,Gadgets ,633.78,3.0,0.0,2024-03-05,delhi
+ORD1065,CHARLIE, charger,Electronics,1131.12,2.0,,2024-03-06,Chennai
+ORD1066,bob,phone,ACCESSORIES,367.76,4.0,,2024-03-07,Bangalore 
+ORD1067,Daisy ,Laptop,Electronics,1624.17,,5.0,2024-03-08,
+ORD1068,Daisy , charger,ACCESSORIES,241.65,,5.0,2024-03-09,Bangalore 
+ORD1069,Alice,phone,ACCESSORIES,,3.0,0.0,2024-03-10,Mumbai
+ORD1070,CHARLIE, charger,ACCESSORIES,1567.27,2.0,,2024-03-11,delhi
+ORD1071,bob,Laptop,Electronics,477.56,4.0,10.0,2024-03-12,Mumbai
+ORD1072,  Ethan,Headphones,Electronics,110.49,4.0,5.0,2024-03-13,delhi
+ORD1073,CHARLIE,Laptop,electronics,1649.38,4.0,10.0,2024-03-14,
+ORD1074,Alice,Laptop,Electronics,1443.03,,5.0,2024-03-15,
+ORD1075,  Ethan,Tablet ,electronics,1485.11,4.0,0.0,2024-03-16,delhi
+ORD1076,Alice,Headphones,electronics,1565.41,1.0,,2024-03-17,Bangalore 
+ORD1077,bob,Headphones,Gadgets ,240.68,2.0,,2024-03-18,delhi
+ORD1078,Alice,phone,ACCESSORIES,781.08,1.0,10.0,2024-03-19,Mumbai
+ORD1079,CHARLIE,Headphones,electronics,320.15,2.0,10.0,2024-03-20,Bangalore 
+ORD1080,bob,phone,electronics,1739.9,4.0,10.0,2024-03-21,Bangalore 
+ORD1081,CHARLIE, charger,ACCESSORIES,1284.27,4.0,5.0,2024-03-22,Mumbai
+ORD1082,CHARLIE,Tablet ,Electronics,728.71,2.0,5.0,2024-03-23,Mumbai
+ORD1083,  Ethan,phone,Gadgets ,220.76,3.0,5.0,2024-03-24,Bangalore 
+ORD1084,  Ethan,phone,Gadgets ,690.87,2.0,10.0,2024-03-25,
+ORD1085,CHARLIE,Headphones,ACCESSORIES,717.85,3.0,0.0,2024-03-26,delhi
+ORD1086,Alice,Tablet ,electronics,1486.25,1.0,,2024-03-27,
+ORD1087,Daisy , charger,Electronics,1311.36,1.0,0.0,2024-03-28,
+ORD1088,bob,Laptop,Electronics,1785.7,1.0,10.0,2024-03-29,Mumbai
+ORD1089,  Ethan,Tablet ,electronics,,4.0,0.0,2024-03-30,delhi
+ORD1090,CHARLIE,Laptop,Electronics,327.23,1.0,0.0,2024-03-31,Bangalore 
+ORD1091,Daisy ,Headphones,electronics,1455.17,3.0,,2024-04-01,
+ORD1092,bob,Headphones,Electronics,1545.49,1.0,10.0,2024-04-02,Bangalore 
+ORD1093,Daisy ,Headphones,electronics,1166.43,2.0,,2024-04-03,
+ORD1094,bob,Tablet ,ACCESSORIES,1564.84,2.0,10.0,2024-04-04,Mumbai
+ORD1095,bob,Headphones,Gadgets ,1038.21,4.0,5.0,2024-04-05,
+ORD1096,CHARLIE,Tablet ,Gadgets ,,2.0,0.0,2024-04-06,delhi
+ORD1097,CHARLIE,Headphones,Gadgets ,912.33,3.0,5.0,2024-04-07,delhi
+ORD1098,  Ethan,Headphones,ACCESSORIES,148.3,1.0,0.0,2024-04-08,Bangalore 
+ORD1099,Daisy , charger,Gadgets ,304.99,4.0,10.0,2024-04-09,delhi
